@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>WanderSoul Travel</title>
+    <link href="jquery/jquery-ui.min.css" rel="stylesheet" />
+    <link href="styles/stylesheet.css" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" style="color: #154c79" href="index.html"
+          >WanderSoul Travel</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="bundles.html">Bundles</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="testimonials.html">Testimonials</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="header-image">
+      <div id="title-style">
+        <h1 id="site-title">WanderSoul Travel</h1>
+        <p class="hero-tagline">
+          Embark on Our WanderSoul-Fueled Travel Adventures
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <h2 class="fw-bold mb-3 mt-5 text-center" style="color: #154c79">
+        Sign-in
+      </h2>
+
+      <div class="content-form-sign-in">
+        <form>
+          <div class="mb-3 col-18">
+            <input
+              type="email"
+              class="form-control"
+              id="inputEmailSign"
+              placeholder="Email"
+              pattern="^[^@]+@(?(yahoo|hotmail|gmail))[^@]+\.[a-z]{2,}$"
+            />
+          </div>
+
+          <div class="mb-3 col-18">
+            <input
+              type="password"
+              class="form-control"
+              id="inputPasswordSign"
+              placeholder="Password"
+              pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@.#$!%*?^])[A-Za-z\d@.#$!%*?]{5,15}$"
+            />
+          </div>
+
+          <div class="mb-3">
+            <div class="form-check">
+              <input
+                class="form-check-input"
+                type="checkbox"
+                id="checkRemember"
+              />
+              <div class="text-color">
+                <label class="form-check-label" for="checkRemember"
+                  >Remember me</label
+                >
+              </div>
+            </div>
+          </div>
+          <div class="d-flex justify-content-center mt-3">
+            <button type="button" class="button-col" onclick="login()">
+              Log in
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <br /><br />
+
+      <h2
+        id="create-section"
+        class="fw-bold mb-3 text-center"
+        style="color: #154c79"
+      >
+        Create Account
+      </h2>
+
+      <div class="content-form">
+        <form>
+          <select name="mr" id="court-title" class="mb-3">
+            <option value="mr">Mr.</option>
+            <option value="mrs">Mrs.</option>
+            <option value="ms">Ms.</option>
+          </select>
+          <div class="mb-3 col-7">
+            <label class="form-label" for="inputFirst">First Name*</label>
+            <input
+              type="text"
+              class="form-control"
+              id="inputFirst"
+              placeholder="First Name"
+              pattern="[A-Za-z]+"
+              required
+              title="Enter letters only"
+            />
+          </div>
+          <div class="mb-3 col-7">
+            <label class="form-label" for="inputLast">Last Name*</label>
+            <input
+              type="text"
+              class="form-control"
+              id="inputLast"
+              placeholder="Last Name"
+              pattern="[A-Za-z]+"
+              required
+              title="Enter letters only"
+            />
+          </div>
+
+          <div class="mb-3 col-7">
+            <label class="form-label" for="inputEmail">Email Address*</label>
+            <input
+              type="email"
+              class="form-control"
+              id="inputEmail"
+              placeholder="Email"
+              pattern="^[^@]+@(?(yahoo|hotmail|gmail))[^@]+\.[a-z]{2,}$"
+              required
+              title="Enter a valid email address"
+            />
+          </div>
+
+          <div class="mb-3 col-7">
+            <label class="form-label" for="inputPassword">Password*</label>
+            <input
+              type="password"
+              class="form-control"
+              id="inputPassword"
+              placeholder="Password"
+              pattern="^(?=.*?[A-Z])(?=.*?[a-z])(?=.*?[0-9])(?=.*?[#?!@$%^*-]).{5,15}$"
+              required
+              title="Must be 5-15 characters and include: 1 uppercase, 1 lowercase, 1 number, and 1 special character (@.#$!%*?&^)""
+            />
+          </div>
+
+          <div class="mb-3 col-7">
+            <label class="form-label" for="inputPhone"
+              >Primary contact number</label
+            >
+            <input
+              type="tel"
+              class="form-control"
+              id="inputPhone"
+              placeholder="703-999-9999"
+              pattern="^[0-9]{3}-[0-9]{3}-[0-9]{4}$"
+              title="Enter numbers only. Include hyphens. "
+            />
+          </div>
+
+          <div class="mb-3 col-16">
+            <label class="form-label" for="inputText"
+              >Add any special accomodations needed for your trips:</label
+            >
+            <input
+              type="text"
+              class="form-control"
+              id="inputText"
+              placeholder="Text"
+              pattern="^.{1,200}$"
+              title="Enter up to 200 characters"
+            />
+          </div>
+
+          <div class="mb-3">
+            <div class="form-check">
+              <input class="form-check-input" type="checkbox" id="signNews" />
+              <label class="form-check-label" for="signNews"
+                >Sign up for newsletter</label
+              >
+            </div>
+          </div>
+          <div class="d-flex justify-content-center mt-3">
+            <button type="button" class="button-col" onclick="validateCreate()">
+              Create account
+            </button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer
+      class="footer-style text-center text-lg-start border border-white mt-xl-5 pt-4 bg-body-tertiary"
+    >
+      <div class="container p-4">
+        <div class="row">
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="text-uppercase mb-4">About us</h5>
+            <ul class="footer-style-list list-unstyled">
+              <li>
+                <a href="testimonials.html" class="text-black">Testimonials</a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="text-uppercase mb-4">Bundles</h5>
+            <ul class="list-unstyled">
+              <li>
+                <a href="bundles.html" class="text-black"
+                  >Explore all travel bundles</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="text-uppercase mb-4">Account</h5>
+            <ul class="footer-style-list list-unstyled">
+              <li>
+                <a href="signup.html#create-section" class="text-black"
+                  >Create account</a
+                >
+              </li>
+              <li><a href="signup.html" class="text-black">Sign-in</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4">
+            <h5 class="text-uppercase mb-4">Contact us</h5>
+            <ul class="footer-style-list list-unstyled">
+              <li>45730 Ashburn Road, Ashburn, VA</li>
+              <li>(803)-500-3224</li>
+              <li>
+                <a href="mailto:info@wandersoultravel.com" class="text-black"
+                  >info@wandersoultravel.com</a
+                >
+              </li>
+              <li id="footer-icons" class="mt-3">
+                <a href="https://facebook.com"
+                  ><i class="fa fa-facebook"></i
+                ></a>
+                <a href="https://x.com"><i class="fa fa-close"></i></a>
+                <a href="https://linkedin.com"
+                  ><i class="fa fa-linkedin"></i
+                ></a>
+                <a href="https://instagram.com"
+                  ><i class="fa fa-instagram"></i
+                ></a>
+                <a href="https://youtube.com"><i class="fa fa-youtube"></i></a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div id="name-footer" class="text-center pt-3 border-top">
+          <p>WanderSoul Travel | &copy; 2025 Estefania Sargeant</p>
+          <p style="font-size: 0.75rem">
+            Images provided by
+            <a href="https://unsplash.com" target="_blank" class="text-muted"
+              >Unsplash</a
+            >
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <<div id="dialog" style="display:none;"></div>
+    <script src="jquery/jquery-3.7.1.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="jquery/jquery-ui.min.js"></script>
+    <script src="scripts/script.js"></script>
+  </body>
+</html>

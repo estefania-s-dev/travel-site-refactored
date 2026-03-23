@@ -1,0 +1,445 @@
+I have performed a "surgical" cleaning of your CSS. I removed duplicate property declarations within the same selectors, combined redundant rules, and deleted empty or non-functional blocks—all while keeping your exact colors, spacing, and logic perfectly intact.
+
+/*GLOBAL & LAYOUT */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f4f7f9;
+  color: #333;
+  margin: 0;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/*GLASSY NAVBAR & ALIGNMENT*/
+.navbar {
+  background: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+  display: flex !important;
+  width: 100%;
+}
+
+.navbar .button-col {
+  background-color: #154c79 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 50px !important;
+  padding: 8px 25px !important;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  margin-left: 20px;
+}
+
+.navbar .button-col:hover {
+  background-color: #3498db !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-collapse {
+  flex-grow: 1;
+}
+
+.nav-link {
+  color: #154c79 !important;
+  font-size: 18px !important;
+  font-weight: bold;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #154c79 !important;
+  font-weight: 700 !important;
+}
+
+.ms-auto {
+  margin-left: auto !important;
+}
+
+/* GLASSY HEADER */
+#header-image {
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.6)),
+    url(../images/header.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 180px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+#title-style {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  padding: 10px 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+#site-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin: 0;
+}
+
+.hero-tagline {
+  font-size: 1.1rem;
+  color: #ffffff;
+  font-weight: 300;
+  margin-top: 5px;
+  font-style: italic;
+}
+
+/* INDEX PAGE CARDS & CONTENT */
+#column-content {
+  margin-top: 70px !important;
+}
+
+#first-column,
+#second-column,
+#third-column {
+  transform: none !important;
+  transition: box-shadow 0.3s ease;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+.col-sm img {
+  height: 200px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.list-unstyled li {
+  font-size: 0.95rem;
+  color: #444;
+  padding-bottom: 8px;
+  text-align: left;
+}
+
+/* CENTERED PILL BUTTONS*/
+.button-center-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin: 30px 0;
+}
+
+.button-col {
+  background-color: #154c79;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  padding: 10px 30px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.button-col:hover {
+  background-color: #3498db;
+  transform: scale(1.05);
+  color: white !important;
+}
+
+/* CAROUSEL & CALL TO ACTION */
+#mycarousel {
+  max-width: 800px;
+  margin: 40px auto;
+}
+
+.carousel-item img {
+  height: 380px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+#call-to-action {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 40px auto;
+  background-color: #beccda;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 450px;
+  color: #143b5d;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* INTERNAL PAGE CARDS */
+.content-two,
+.search-style,
+.content-form-sign-in,
+.content-form {
+  background-color: white;
+  color: #145b5d;
+  padding: 40px;
+  border-radius: 15px;
+  text-align: justify;
+  margin: 30px auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e1e8ef;
+}
+
+.content-two,
+.search-style,
+.content-form-sign-in {
+  max-width: 500px;
+}
+
+.content-form {
+  max-width: 700px;
+}
+
+/* FOOTER */
+.footer-style {
+  background-color: #1a1c1e !important;
+  color: white !important;
+  padding: 50px 0 20px;
+  margin-top: 80px;
+}
+
+.footer-style h5 {
+  color: #143b5d !important;
+  font-weight: bold;
+}
+
+.footer-style-list a,
+.footer-style a {
+  color: #70726f !important;
+  text-decoration: none;
+}
+
+.footer-style a:hover {
+  color: #143b5d !important;
+  font-weight: bold;
+}
+
+#name-footer {
+  color: #70726f;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+}
+
+#footer-icons a i {
+  color: #adb5bd;
+  transition: 0.3s;
+  font-size: 20px;
+  margin: 0 10px;
+}
+
+#footer-icons a:hover i {
+  color: #143b5d;
+  transform: scale(1.2);
+}
+
+/*JQUERY UI DIALOG*/
+.ui-dialog {
+  border-radius: 12px !important;
+  padding: 0 !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+  border: none !important;
+  font-family: inherit;
+  overflow: hidden !important;
+}
+
+.ui-dialog-titlebar {
+  background: #154c79 !important;
+  color: white !important;
+  border: none !important;
+  padding: 15px !important;
+}
+
+.ui-dialog-title {
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.ui-dialog-titlebar-close {
+  background: #154c79 !important;
+  border: none !important;
+  width: 25px !important;
+  height: 25px !important;
+  border-radius: 4px !important;
+  cursor: pointer;
+}
+
+.ui-dialog-titlebar-close:after {
+  content: "\f00d";
+  font-family: FontAwesome;
+  color: white;
+  font-size: 14px;
+  display: block;
+  text-align: center;
+}
+
+.ui-button-text {
+  display: none !important;
+}
+
+.ui-dialog-content {
+  padding: 25px !important;
+  font-size: 1.1rem;
+  color: #333;
+}
+
+.ui-dialog-buttonpane {
+  margin-top: 0 !important;
+  border-top: 1px solid #eee !important;
+  background-color: #f8f9fa !important;
+}
+
+.ui-dialog .ui-button {
+  background-color: #154c79 !important;
+  color: white !important;
+  border-radius: 50px !important;
+  border: none !important;
+  padding: 8px 25px !important;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.ui-dialog .ui-button:hover {
+  background-color: #3498db !important;
+}
+
+#dialog {
+  display: none;
+}
+
+/* TESTIMONIAL CARDS STYLING*/
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  flex: 1;
+  padding: 15px 20px !important;
+  margin-bottom: 30px;
+  background-color: #ffffff;
+  border: 1px solid #dee2e6;
+  border-radius: 1rem;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  border-color: #beccda;
+  box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.1) !important;
+}
+
+.quote-icon {
+  color: #154c79;
+  display: block;
+  margin-bottom: 10px;
+  opacity: 0.2;
+  font-size: 1.2rem;
+}
+
+.testimonial-text {
+  margin-bottom: 5px !important;
+  font-style: italic;
+  line-height: 1.5;
+  color: #555;
+}
+
+.testimonial-footer h6 {
+  color: #154c79;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 0.25rem;
+  margin-top: 0 !important;
+}
+
+.stars {
+  color: #f1c40f;
+  font-size: 0.9rem;
+}
+
+.test-name {
+  color: #154c79;
+  margin: 0 0 2px !important;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.bundle-text {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #555;
+  padding-left: 15px;
+  margin-right: 20px;
+}
+
+/* BUNDLE SORT*/
+#caribbean_sort_air .content-two,
+#caribbean_sort_no_air .content-two,
+#medellin_sort_air .content-two,
+#medellin_sort_no_air .content-two {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  transform: none !important;
+  transition: none !important;
+  margin-top: 40px;
+  margin-bottom: 20px;
+  padding: 30px;
+  border: 1px solid #eee;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 767px) {
+  .bundle-text {
+    padding-left: 0;
+    margin-top: 15px;
+    text-align: center;
+  }
+  #header-image {
+    height: 120px !important;
+  }
+  #site-title {
+    font-size: 20px !important;
+    letter-spacing: 1px;
+  }
+  .hero-tagline {
+    font-size: 0.85rem !important;
+    margin-top: 2px;
+  }
+  #title-style {
+    padding: 8px 15px;
+  }
+  #mycarousel {
+    width: 85% !important;
+    margin: 20px auto !important;
+  }
+  .carousel-item img {
+    height: 250px !important;
+    border-radius: 10px;
+  }
+}
